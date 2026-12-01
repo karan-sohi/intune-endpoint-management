@@ -17,6 +17,7 @@ Northshore Health Clinic is a made-up clinic with 10 staff across Clinical, Rece
 - [Identity and enrollment](phase-1-identity/): tenant setup, users and groups, group-based licensing, admin roles with a custom Intune role, Entra device settings, Intune enrollment settings, Windows Hello for Business and Windows Autopilot
 - [Device management](device-management/): configuration profile, compliance, BitLocker, Windows LAPS, update rings and remote actions
 - [Protection](protection/): Conditional Access for MFA, legacy authentication, compliant devices and admin sessions, plus Defender Antivirus and Windows Firewall policies
+- [Apps](apps/): Company Portal, a self-service Store app, a packaged Win32 app, Microsoft 365 Apps and app protection on iPhone
 
 ## Scripts
 
