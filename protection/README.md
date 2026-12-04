@@ -1,6 +1,6 @@
 # Protection
 
-This covers Conditional Access, Defender Antivirus and Windows Firewall. Compliance, BitLocker and LAPS are in [device management](../device-management/); I made non-compliant devices to get blocked from accessing company resources.
+This covers Conditional Access, Defender Antivirus and Windows Firewall. Compliance, BitLocker and LAPS are in [device management](../device-management/); this is where a non-compliant device actually gets blocked from company resources.
 
 ## Before the policies
 
@@ -53,7 +53,7 @@ Screenshots: [firewall off](screenshots/p3-E-firewall-off.png), [firewall not co
 
 The admin roles (Global Administrator, Intune Administrator, Privileged Role Administrator, Conditional Access Administrator and Security Administrator) have to sign in again with MFA every 4 hours, and the browser session doesn't persist. It targets directory roles instead of people, so anyone given one of those roles is covered. Tom's Intune Administrator role is PIM-eligible, so the policy only applies to him while the role is active.
 
-What If showed CA01 and CA04 for my admin account, and CA01 and CA03 but not CA04 for Sarah. After turning it on, going back to the portal gave "Interaction required" with AADSTS70044 (session expired because of sign-in frequency). The rejected session shows as Failure 70044 in the sign-in log, and the fresh sign-in after it shows CA04 as Success.
+What If showed CA01 and CA04 for my admin account, and CA01 and CA03 but not CA04 for Sarah. After turning it on, going back to the portal gave "Interaction required" with AADSTS70044 (session expired because of sign-in frequency). The sign-in log shows an earlier forced re-authentication as Failure 70044, and its Conditional Access tab shows CA04 applied.
 
 Screenshots: [What If for admin](screenshots/p3-F-whatif-admin.png), [What If for Sarah](screenshots/p3-F-whatif-sarah-no-ca04.png), [session expired](screenshots/p3-F-ca04-session-expired.png), [70044 in the sign-in log](screenshots/p3-F-ca04-reauth-70044.png), [CA04 success](screenshots/p3-F-ca04-success.png)
 

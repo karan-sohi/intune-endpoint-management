@@ -4,7 +4,7 @@ Hands-on lab that builds endpoint management for a fictional 10-person health cl
 
 ## Scenario
 
-Northshore Health Clinic is a made-up clinic with 10 staff across Clinical, Reception and IT. Everything runs in a Microsoft 365 trial tenant licensed with Intune Plan 1 and Enterprise Mobility + Security E5 (which includes Entra ID P1/P2). The test device is a Windows 11 Enterprise VM.
+Northshore Health Clinic is a made-up clinic with 10 staff across Clinical, Reception and IT. Everything runs in a Microsoft 365 trial tenant licensed with Intune Plan 1 and Enterprise Mobility + Security E5 (which includes Entra ID P1/P2). A Microsoft 365 E5 trial was added later for Remediations, which need Windows Enterprise E3/E5. The test device is a Windows 11 Enterprise VM.
 
 ## Lab environment
 
@@ -18,6 +18,7 @@ Northshore Health Clinic is a made-up clinic with 10 staff across Clinical, Rece
 - [Device management](device-management/): configuration profile, compliance, BitLocker, Windows LAPS, update rings and remote actions
 - [Protection](protection/): Conditional Access for MFA, legacy authentication, compliant devices and admin sessions, plus Defender Antivirus and Windows Firewall policies
 - [Apps](apps/): Company Portal, a self-service Store app, a packaged Win32 app, Microsoft 365 Apps and app protection on iPhone
+- [Automation](automation/): Microsoft Graph PowerShell device report, a remediation script pair, Endpoint analytics and Intune reports
 
 ## Scripts
 

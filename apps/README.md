@@ -33,7 +33,7 @@ Screenshots: [requirements](screenshots/p4-C-7zip-requirements.png), [install no
 
 Microsoft 365 Apps for Windows is deployed with the configuration designer: Word, Excel, PowerPoint and Outlook, 64-bit, Monthly Enterprise Channel, older versions removed and the license terms accepted for users. It's Required for `GRP-Autopilot-Devices`.
 
-All four apps installed on the VM, and Word signed Sarah in automatically. My tenant has no Office license, so Word shows "Activation Required" and will switch to reduced functionality after the grace period. The user status showed Installed before the device status caught up.
+All four apps installed on the VM, and Word signed Sarah in automatically. At the time Sarah had no Office license, so Word showed "Activation Required" and would have switched to reduced functionality after the grace period. She later got a Microsoft 365 E5 trial for [remediations](../automation/#remediation-support-details), which includes Office. The user status showed Installed before the device status caught up.
 
 Screenshots: [install status](screenshots/p4-D-m365-apps-status.png), [Office apps on the VM](screenshots/p4-D-office-apps-start-menu.png), [Word account page](screenshots/p4-D-word-activation-required.png)
 

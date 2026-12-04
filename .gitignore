@@ -13,7 +13,10 @@ screenshots-raw/
 # Script output and exports that may contain tenant IDs or user data
 *-export.csv
 *-report.csv
+DeviceReport-*.csv
+automation/**/*.csv
 output/
+
 
 # macOS and editor files
 .DS_Store
