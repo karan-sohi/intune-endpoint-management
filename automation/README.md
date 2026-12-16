@@ -46,7 +46,9 @@ Screenshots: [Windows data settings](screenshots/p5-B-windows-data.png), [Sarah'
 
 Endpoint analytics was already connected in the tenant. The Intune data collection policy is a Windows health monitoring profile assigned to All Devices, and it's what lets devices send startup, app reliability and other health data to Intune. Configuration Manager data collection is not connected because there is no ConfigMgr in this lab.
 
-Screenshots: [settings](screenshots/p5-C-endpoint-analytics-settings.png), [data collection policy](screenshots/p5-C-data-collection-policy.png)
+The first data took about ten days to show up. While waiting I checked each part on the VM: the data collection profile had succeeded, the DiagTrack service was running, no policy limited diagnostic data, and `Test-NetConnection v10.events.data.microsoft.com -Port 443` succeeded. NHC-LABWIN01 then got a startup performance score of 74 (Meeting goals). The last sign-in wasn't counted because it came right after a feature update. The tenant score still shows insufficient data with only one device.
+
+Screenshots: [settings](screenshots/p5-C-endpoint-analytics-settings.png), [data collection policy](screenshots/p5-C-data-collection-policy.png), [startup performance](screenshots/p5-C-startup-performance.png)
 
 ## Built-in reports
 
